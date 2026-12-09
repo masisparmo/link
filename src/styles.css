@@ -480,6 +480,23 @@ button {
   background-color: var(--youtube-hover);
 }
 
+.wa-icon {
+  color: #16a34a;
+  flex-shrink: 0;
+}
+
+[data-theme='dark'] .wa-icon {
+  color: #4ade80;
+}
+
+.btn-whatsapp:hover {
+  border-color: #16a34a;
+}
+
+[data-theme='dark'] .btn-whatsapp:hover {
+  border-color: #4ade80;
+}
+
 /* ==========================================================================
    Hero Section: Half-Body Studio Portrait + Role Caption + Full Name
    ========================================================================== */

@@ -296,6 +296,10 @@ function downloadVCard() {
     lines.push(`TEL;TYPE=CELL,VOICE:${p.phone.trim()}`);
   }
 
+  if (p.whatsappUrl && p.whatsappUrl.trim() !== '') {
+    lines.push(`URL;TYPE=WhatsApp:${p.whatsappUrl.trim()}`);
+  }
+
   p.socialLinks.forEach((social) => {
     lines.push(`URL;TYPE=${social.name}:${social.url}`);
   });

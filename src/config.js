@@ -14,9 +14,9 @@ export const PROFILE_CONFIG = {
     en: 'AI Trainer for Productivity, Vibe Coder & Author',
   },
   organization: 'isparmo.com',
-  email: 'isparmo@gmail.com',
-  // Opsional: isi nomor HP / WhatsApp internasional (contoh: '+6281234567890') agar ikut tersimpan di vCard (.vcf)
-  phone: '',
+  email: 'mail@isparmo.com',
+  phone: '08121083060',
+  whatsappUrl: 'https://wa.me/628121083060',
   website: 'https://www.isparmo.com',
   portraitUrl: '/src/assets/images/isparmo_portrait_studio_1796782261616.jpg',
   note: {
@@ -211,13 +211,11 @@ export const TRANSLATIONS = {
     heroBio:
       'Membantu individu, pendidik, dan profesional memanfaatkan kecerdasan buatan untuk produktivitas nyata, membangun aplikasi praktis lewat vibe coding, serta menerbitkan buku dan materi edukasi digital.',
     ctaSaveContact: 'Simpan Kontak ke HP',
+    ctaWhatsapp: 'WhatsApp',
     ctaEmail: 'Kirim Email',
     ctaShare: 'Bagikan',
     quickBarLabel: 'Akses cepat profil',
     socialTitle: 'Media Sosial Resmi',
-    socialSubtitle:
-      'Ikuti akun resmi saya melalui subdomain terverifikasi isparmo.com dan kanal YouTube untuk pembaruan harian.',
-    socialAction: 'Subscribe YouTube →',
     worksTitle: 'Website, Karya Aplikasi, Buku & Toko',
     worksSubtitle:
       'Jelajahi artikel mendalam, koleksi karya aplikasi, e-book di Google Play Books, buku cetak, hingga toko online resmi.',
@@ -243,7 +241,7 @@ export const TRANSLATIONS = {
     themeToDark: 'Mode Gelap',
     themeToLight: 'Mode Terang',
     toastVcard: 'File kontak Isparmo.vcf diunduh. Buka file untuk menyimpan ke HP.',
-    toastEmailCopied: 'Email isparmo@gmail.com berhasil disalin.',
+    toastEmailCopied: 'Email mail@isparmo.com berhasil disalin.',
     toastProfileCopied: 'Tautan halaman profil berhasil disalin.',
     toastVideoCopied: 'Tautan video YouTube berhasil disalin.',
     toastCopyFailed: 'Tidak dapat menyalin otomatis. Silakan salin secara manual.',
@@ -273,13 +271,11 @@ export const TRANSLATIONS = {
     heroBio:
       'Helping individuals, educators, and professionals apply AI for practical productivity, build purposeful software through vibe coding, and publish accessible books and digital learning resources.',
     ctaSaveContact: 'Save Contact to Phone',
+    ctaWhatsapp: 'WhatsApp',
     ctaEmail: 'Send Email',
     ctaShare: 'Share',
     quickBarLabel: 'Quick profile links',
     socialTitle: 'Official Social Media',
-    socialSubtitle:
-      'Follow my verified isparmo.com social profiles and YouTube channel for daily updates and insights.',
-    socialAction: 'Subscribe on YouTube →',
     worksTitle: 'Website, Web Apps, Books & Store',
     worksSubtitle:
       'Explore in-depth articles, custom web apps, Google Play Books, printed editions, and my official online store.',
@@ -305,7 +301,7 @@ export const TRANSLATIONS = {
     themeToDark: 'Dark Mode',
     themeToLight: 'Light Mode',
     toastVcard: 'Isparmo.vcf downloaded. Open the file to save the contact to your phone.',
-    toastEmailCopied: 'Email isparmo@gmail.com copied to clipboard.',
+    toastEmailCopied: 'Email mail@isparmo.com copied to clipboard.',
     toastProfileCopied: 'Profile link copied to clipboard.',
     toastVideoCopied: 'YouTube video link copied to clipboard.',
     toastCopyFailed: 'Unable to copy automatically. Please copy manually.',
