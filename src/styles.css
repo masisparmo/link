@@ -638,11 +638,16 @@ button {
 }
 
 .hero-cta-group {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
+  max-width: 500px;
   margin-bottom: 30px;
+}
+
+.hero-cta-group .btn {
+  width: 100%;
+  min-width: 0;
 }
 
 .hero-quick-bar {
@@ -1025,10 +1030,14 @@ button {
 }
 
 .cred-certs-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
+}
+
+.cred-certs-actions .cred-verify-link {
+  width: 100%;
+  min-width: 0;
 }
 
 .cred-badge-list {
@@ -1555,7 +1564,88 @@ button {
 }
 
 /* ==========================================================================
-   Section 5: Direct Contact & vCard Save Panel
+   Section 5: Compact Collapsible FAQ (AEO-Friendly Accordion)
+   ========================================================================== */
+
+.faq-section {
+  padding-block: 52px;
+}
+
+.faq-header {
+  margin-bottom: 22px;
+}
+
+.faq-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.faq-item {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--duration-fast) var(--ease-settle);
+}
+
+.faq-item:hover,
+.faq-item[open] {
+  border-color: var(--border-strong);
+}
+
+.faq-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 52px;
+  padding: 14px 18px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink-primary);
+  cursor: pointer;
+}
+
+.faq-summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-chevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  color: var(--accent-text);
+  flex-shrink: 0;
+  transition: transform var(--duration-fast) var(--ease-settle);
+}
+
+.faq-item[open] .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 0 18px 16px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.faq-answer p {
+  margin: 12px 0 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+/* ==========================================================================
+   Section 6: Direct Contact & vCard Save Panel
    ========================================================================== */
 
 .contact-panel {
@@ -1816,9 +1906,9 @@ button {
   }
 
   .hero-cta-group {
-    display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
+    max-width: none;
     width: 100%;
     margin-bottom: 22px;
   }
@@ -1986,6 +2076,24 @@ button {
   .youtube-showcase,
   .instagram-widget-shell {
     padding: 16px;
+  }
+
+  .faq-section {
+    padding-block: 36px;
+  }
+
+  .faq-list {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .faq-summary {
+    padding: 12px 14px;
+    font-size: 0.875rem;
+  }
+
+  .faq-answer {
+    padding: 0 14px 14px;
   }
 
   .youtube-actions,

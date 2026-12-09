@@ -112,6 +112,21 @@ export const TRANSLATIONS = {
     instagramTitle: 'Update Instagram Terbaru',
     instagramSubtitle: 'Kiriman dan sorotan terbaru langsung dari profil Instagram resmi saya.',
     instagramAction: 'Follow di Instagram →',
+    faqTitle: 'Pertanyaan Umum',
+    faqSubtitle:
+      'Ringkasan cepat profil, karya aplikasi & buku, verifikasi sertifikat, serta cara kolaborasi.',
+    faqQ1: 'Siapa Ir. ISPARMO, S.T., IPM., ASEAN Eng.?',
+    faqA1:
+      'Ir. ISPARMO, S.T., IPM., ASEAN Eng. adalah insinyur profesional dengan pengalaman lebih dari 20 tahun, pendiri Komunitas AI untuk Semua (KAIS), Trainer AI untuk produktivitas (kerangka CRAFT & MOTION), vibe coder, penulis 20 e-book, 2× juara nasional, dan pemegang 10 sertifikasi resmi.',
+    faqQ2: 'Apa saja karya aplikasi AI dan buku unggulan Isparmo?',
+    faqA2:
+      'Karya aplikasi webnya meliputi Prompt Studio (promptstudio.isparmo.com) untuk generator prompt gambar & video, Moci PDF (mocipdf.isparmo.com) untuk editor lembar kerja PDF di tablet, serta proyek lain di page.isparmo.com. Koleksi 20 e-book termasuk Panduan Lengkap Prompt Engineering, The Power of ChatGPT, dan Guru Cyborg tersedia di ebook.isparmo.com dan buku.isparmo.com.',
+    faqQ3: 'Bagaimana cara memverifikasi sertifikasi dan penghargaan Isparmo?',
+    faqA3:
+      'Daftar lengkap 10 sertifikasi (ASEAN Engineer, IBM SkillsBuild, Hacktiv8 × IBM, Remote Skills Academy, AIM ASEAN) beserta 2 penghargaan juara nasional (SEO Acer & Fotografi PEI) dapat diperiksa di www.isparmo.com/p/sertifikat.html dan diverifikasi langsung melalui lencana digital resmi di credly.com/users/isparmo/badges/credly.',
+    faqQ4: 'Bagaimana cara mengundang pelatihan AI atau menghubungi langsung?',
+    faqA4:
+      'Untuk undangan workshop AI untuk produktivitas, pembicara, atau kolaborasi aplikasi, Anda dapat mengirim email ke mail@isparmo.com, menghubungi WhatsApp di +62 812-1083-060 (wa.me/628121083060), atau mengunduh kartu kontak Isparmo.vcf langsung dari halaman ini.',
     contactTitle: 'Kontak & Kolaborasi',
     contactSubtitle:
       'Untuk undangan pelatihan AI untuk produktivitas, kolaborasi aplikasi, pembicara, atau korespondensi langsung, silakan hubungi via email atau simpan kontak saya ke ponsel Anda.',
@@ -232,6 +247,21 @@ export const TRANSLATIONS = {
     instagramTitle: 'Latest Instagram Updates',
     instagramSubtitle: 'Recent posts and highlights straight from my official Instagram feed.',
     instagramAction: 'Follow on Instagram →',
+    faqTitle: 'Frequently Asked Questions',
+    faqSubtitle:
+      'Quick answers about Isparmo’s background, AI apps & books, verified credentials, and collaboration.',
+    faqQ1: 'Who is Ir. ISPARMO, S.T., IPM., ASEAN Eng.?',
+    faqA1:
+      'Ir. ISPARMO, S.T., IPM., ASEAN Eng. is a professional engineer (ASEAN Engineer) with 20+ years of experience, founder of Komunitas AI untuk Semua (KAIS), AI Trainer for Productivity (CRAFT & MOTION frameworks), vibe coder, author of 20 e-books, 2× national champion, and holder of 10 verified certifications.',
+    faqQ2: 'What AI web apps and featured books has Isparmo created?',
+    faqA2:
+      'His web applications include Prompt Studio (promptstudio.isparmo.com) for structured AI image & video prompts, Moci PDF (mocipdf.isparmo.com) for editing PDF worksheets on tablets, and more at page.isparmo.com. His 20 e-books—including Panduan Lengkap Prompt Engineering, The Power of ChatGPT, and Guru Cyborg—are available on ebook.isparmo.com and buku.isparmo.com.',
+    faqQ3: 'How can I verify Isparmo’s certifications and awards?',
+    faqA3:
+      'All 10 certifications (ASEAN Engineer, IBM SkillsBuild, Hacktiv8 × IBM, Remote Skills Academy, AIM ASEAN) and 2 national champion awards (Acer National SEO & PEI National Photography) are listed at www.isparmo.com/p/sertifikat.html and verifiable directly via Credly at credly.com/users/isparmo/badges/credly.',
+    faqQ4: 'How do I book an AI training session or get in touch directly?',
+    faqA4:
+      'For AI productivity workshops, speaking invitations, or software collaborations, email mail@isparmo.com, message WhatsApp at +62 812-1083-060 (wa.me/628121083060), or save the official Isparmo.vcf contact card directly from this page.',
     contactTitle: 'Contact & Collaboration',
     contactSubtitle:
       'For AI productivity training, speaking invitations, app collaborations, or direct inquiries, reach out by email or save my contact card to your phone.',

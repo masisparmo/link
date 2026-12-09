@@ -33,15 +33,18 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(dataSrc)) {
             fs.cpSync(dataSrc, path.resolve(distDir, 'data'), {recursive: true, force: true});
           }
-          for (const iconFile of [
+          for (const rootFile of [
             'apple-touch-icon.png',
             'favicon-32x32.png',
             'favicon-16x16.png',
             'favicon.ico',
+            'llms.txt',
+            'robots.txt',
+            'sitemap.xml',
           ]) {
-            const iconSrc = path.resolve(__dirname, iconFile);
-            if (fs.existsSync(distDir) && fs.existsSync(iconSrc)) {
-              fs.copyFileSync(iconSrc, path.resolve(distDir, iconFile));
+            const fileSrc = path.resolve(__dirname, rootFile);
+            if (fs.existsSync(distDir) && fs.existsSync(fileSrc)) {
+              fs.copyFileSync(fileSrc, path.resolve(distDir, rootFile));
             }
           }
         },
