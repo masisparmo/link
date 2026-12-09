@@ -1816,13 +1816,25 @@ button {
   }
 
   .hero-cta-group {
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
+    width: 100%;
     margin-bottom: 22px;
   }
 
   .hero-cta-group .btn {
-    flex: 1 1 auto;
+    width: 100%;
+    min-width: 0;
+    padding: 10px 10px;
+    font-size: 0.84375rem;
+    gap: 6px;
+  }
+
+  .hero-cta-group .btn svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
   }
 
   .hero-quick-bar {
@@ -1889,12 +1901,17 @@ button {
   }
 
   .cred-certs-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
     width: 100%;
   }
 
   .cred-verify-link {
-    flex: 1 1 auto;
+    width: 100%;
+    min-width: 0;
     min-height: 44px;
+    padding: 6px 8px;
   }
 
   .section-header {
@@ -1971,15 +1988,54 @@ button {
     padding: 16px;
   }
 
+  .youtube-actions,
+  .contact-btn-group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+  }
+
+  .youtube-actions > :first-child,
+  .contact-btn-group > :first-child {
+    grid-column: 1 / -1;
+  }
+
+  .youtube-actions .btn,
+  .contact-btn-group .btn {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 10px;
+    font-size: 0.84375rem;
+    gap: 6px;
+  }
+
   .contact-panel {
     padding: 22px;
     gap: 22px;
+  }
+
+  .contact-controls {
+    width: 100%;
   }
 
   .footer-inner {
     flex-direction: column;
     align-items: flex-start;
     gap: 8px;
+  }
+}
+
+@media (max-width: 390px) {
+  .hero-cta-group .btn {
+    padding: 10px 6px;
+    font-size: 0.78125rem;
+    gap: 5px;
+  }
+
+  .cred-verify-link {
+    font-size: 0.78125rem;
+    padding: 6px 6px;
   }
 }
 

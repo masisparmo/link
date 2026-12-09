@@ -161,7 +161,7 @@ export const TRANSLATIONS = {
     kicker3: 'Author',
     heroBio:
       'Helping individuals, educators, and professionals apply AI for practical productivity, build purposeful software through vibe coding, and publish accessible books and digital learning resources.',
-    ctaSaveContact: 'Save Contact to Phone',
+    ctaSaveContact: 'Save Contact',
     ctaWhatsapp: 'WhatsApp',
     ctaEmail: 'Send Email',
     ctaShare: 'Share',
