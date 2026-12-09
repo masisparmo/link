@@ -25,6 +25,25 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
+          const vcfSrc = path.resolve(__dirname, 'isparmo.vcf');
+          if (fs.existsSync(distDir) && fs.existsSync(vcfSrc)) {
+            fs.copyFileSync(vcfSrc, path.resolve(distDir, 'isparmo.vcf'));
+          }
+          const dataSrc = path.resolve(__dirname, 'data');
+          if (fs.existsSync(distDir) && fs.existsSync(dataSrc)) {
+            fs.cpSync(dataSrc, path.resolve(distDir, 'data'), {recursive: true, force: true});
+          }
+          for (const iconFile of [
+            'apple-touch-icon.png',
+            'favicon-32x32.png',
+            'favicon-16x16.png',
+            'favicon.ico',
+          ]) {
+            const iconSrc = path.resolve(__dirname, iconFile);
+            if (fs.existsSync(distDir) && fs.existsSync(iconSrc)) {
+              fs.copyFileSync(iconSrc, path.resolve(distDir, iconFile));
+            }
+          }
         },
       },
     ],

@@ -1,0 +1,76 @@
+name: Update Latest YouTube Video
+
+on:
+  schedule:
+    # Berjalan otomatis setiap 6 jam sekali
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-youtube-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest video from YouTube RSS
+        run: |
+          python3 - <<'PY'
+          import html
+          import json
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          CHANNEL_ID = "UCOUpp-NopQ-43t31dmRLB6Q"
+          FEED_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"
+          NS = {
+              "atom": "http://www.w3.org/2005/Atom",
+              "yt": "http://www.youtube.com/xml/schemas/2015",
+          }
+
+          req = urllib.request.Request(FEED_URL, headers={"User-Agent": "link-isparmo-bot/1.0"})
+          with urllib.request.urlopen(req, timeout=15) as resp:
+              xml_data = resp.read()
+
+          root = ET.fromstring(xml_data)
+          entry = root.find("atom:entry", NS)
+          if entry is None:
+              raise SystemExit("No video entry found in YouTube RSS feed.")
+
+          video_id = (entry.findtext("yt:videoId", default="", namespaces=NS) or "").strip()
+          raw_title = (entry.findtext("atom:title", default="", namespaces=NS) or "").strip()
+          published_at = (entry.findtext("atom:published", default="", namespaces=NS) or "").strip()
+
+          if not video_id:
+              raise SystemExit("Missing yt:videoId in RSS entry.")
+
+          payload = {
+              "videoId": video_id,
+              "title": html.unescape(raw_title),
+              "publishedAt": published_at,
+              "url": f"https://www.youtube.com/watch?v={video_id}",
+              "channelName": "Isparmo Ir.",
+              "channelHandle": "@IsparmoSEO",
+          }
+
+          output_path = Path("data/latest-video.json")
+          output_path.parent.mkdir(parents=True, exist_ok=True)
+          output_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Updated latest video: {video_id} - {payload['title']}")
+          PY
+
+      - name: Commit updated video data if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet data/latest-video.json; then
+            echo "No new YouTube video detected."
+            exit 0
+          fi
+          git add data/latest-video.json
+          git commit -m "chore: update latest YouTube video"
+          git push

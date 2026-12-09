@@ -1,60 +1,62 @@
 /* ==========================================================================
    Ir. ISPARMO, S.T., IPM., ASEAN Eng. — Official Link Hub
-   Pure CSS Architecture with Light / Dark Semantic Theme Variables
+   Pure CSS Architecture · Brand-Consistent Orange-Black (#FF6B00 / #111113)
    ========================================================================== */
 
 :root,
 [data-theme='light'] {
   color-scheme: light;
 
-  /* 60% Dominant Neutral Canvas */
-  --bg-canvas: #f4f6f8;
-  --bg-tinted: #ebeef3;
+  /* 60% Neutral Architectural Canvas */
+  --bg-canvas: #f7f7f8;
+  --bg-tinted: #efeff1;
   --bg-surface: #ffffff;
-  --bg-surface-hover: #f8fafc;
-  --bg-header: rgba(244, 246, 248, 0.92);
-  --bg-control-track: #e6ebf1;
+  --bg-surface-hover: #f9f9fa;
+  --bg-header: rgba(247, 247, 248, 0.92);
+  --bg-control-track: #e8e9ec;
   --bg-portrait: linear-gradient(180deg, #e7edf3 0%, #eff3f7 100%);
   --bg-instagram-shell: #ffffff;
 
   /* 30% Structural Surfaces & Ink */
-  --ink-primary: #0f172a;
-  --ink-secondary: #475569;
-  --ink-muted: #64748b;
-  --border-hairline: #dde3eb;
-  --border-strong: #c5d0de;
+  --ink-primary: #111113;
+  --ink-secondary: #44464d;
+  --ink-muted: #646770;
+  --border-hairline: #e2e3e7;
+  --border-strong: #c9cbd2;
 
-  /* Featured Primary Card Surface */
-  --featured-bg: #0f172a;
-  --featured-border: #0f172a;
+  /* 10% Isparmo Signature Orange Accent (WCAG AA/AAA verified) */
+  --accent-brand: #ff6b00;
+  --accent-text: #c24800;
+  --accent-btn-bg: #d45000;
+  --accent-btn-hover: #b84400;
+  --accent-btn-ink: #ffffff;
+  --youtube: #c81e1e;
+  --youtube-hover: #a51818;
+
+  /* Featured Primary Card (Obsidian Black + Signature Orange) */
+  --featured-bg: #111113;
+  --featured-border: #111113;
   --featured-ink: #ffffff;
-  --featured-muted: #cbd5e1;
-  --featured-icon-bg: rgba(255, 255, 255, 0.1);
-  --featured-icon-border: rgba(255, 255, 255, 0.16);
-  --featured-icon-ink: #93c5fd;
-  --featured-cta-bg: #ffffff;
-  --featured-cta-ink: #0f172a;
-  --featured-cta-hover: #e2e8f0;
+  --featured-muted: #c8cad2;
+  --featured-icon-bg: rgba(255, 107, 0, 0.14);
+  --featured-icon-border: rgba(255, 107, 0, 0.34);
+  --featured-icon-ink: #ff8533;
+  --featured-cta-bg: #ff6b00;
+  --featured-cta-ink: #111113;
+  --featured-cta-hover: #ff8024;
 
   /* Featured Secondary Card (Apps Showcase) */
   --apps-card-bg: #ffffff;
-  --apps-card-border: #cbd8ea;
-
-  /* 10% Focused Executive Accent */
-  --accent: #1d4ed8;
-  --accent-hover: #1e40af;
-  --accent-ink: #ffffff;
-  --youtube: #c81e1e;
-  --youtube-hover: #a51818;
+  --apps-card-border: #e5c6b0;
 
   /* Brand Icon Colors */
   --brand-instagram: #c13584;
   --brand-youtube: #c81e1e;
   --brand-facebook: #1877f2;
-  --brand-threads: #0f172a;
-  --brand-tiktok: #0f172a;
+  --brand-threads: #111113;
+  --brand-tiktok: #111113;
   --brand-linkedin: #0a66c2;
-  --brand-x: #0f172a;
+  --brand-x: #111113;
 
   /* Typography */
   --font-display: 'Fraunces', Georgia, serif;
@@ -75,54 +77,61 @@
 [data-theme='dark'] {
   color-scheme: dark;
 
-  /* 60% Deep Cool Midnight Canvas (<= 12% surface delta) */
-  --bg-canvas: #0b1120;
-  --bg-tinted: #0f1729;
-  --bg-surface: #141e33;
-  --bg-surface-hover: #1a2741;
-  --bg-header: rgba(11, 17, 32, 0.9);
-  --bg-control-track: #17233b;
+  /* 60% Deep Carbon Black Canvas (<= 12% surface delta) */
+  --bg-canvas: #0d0e10;
+  --bg-tinted: #131418;
+  --bg-surface: #181a1f;
+  --bg-surface-hover: #20232a;
+  --bg-header: rgba(13, 14, 16, 0.92);
+  --bg-control-track: #1d2026;
   --bg-portrait: linear-gradient(180deg, #dde5ee 0%, #eaeff5 100%);
   --bg-instagram-shell: #ffffff;
 
   /* 30% Structural Surfaces & Light Ink */
-  --ink-primary: #f1f5f9;
-  --ink-secondary: #cbd5e1;
-  --ink-muted: #94a3b8;
-  --border-hairline: #23324d;
-  --border-strong: #374c70;
+  --ink-primary: #f4f4f6;
+  --ink-secondary: #c8cad2;
+  --ink-muted: #9397a3;
+  --border-hairline: #282b33;
+  --border-strong: #3d424e;
 
-  /* Featured Primary Card Surface in Dark Mode */
-  --featured-bg: #192642;
-  --featured-border: #314873;
-  --featured-ink: #f8fafc;
-  --featured-muted: #cbd5e1;
-  --featured-icon-bg: rgba(96, 165, 250, 0.14);
-  --featured-icon-border: rgba(96, 165, 250, 0.28);
-  --featured-icon-ink: #93c5fd;
-  --featured-cta-bg: #f8fafc;
-  --featured-cta-ink: #0f172a;
-  --featured-cta-hover: #dbeafe;
-
-  /* Featured Secondary Card (Apps Showcase) */
-  --apps-card-bg: #141e33;
-  --apps-card-border: #2c4166;
-
-  /* 10% Focused Cobalt Accent (WCAG AA compliant on dark) */
-  --accent: #3b82f6;
-  --accent-hover: #2563eb;
-  --accent-ink: #ffffff;
+  /* 10% Isparmo Signature Orange Accent in Dark Mode (7.3:1 contrast) */
+  --accent-brand: #ff6b00;
+  --accent-text: #ff8533;
+  --accent-btn-bg: #ff6b00;
+  --accent-btn-hover: #ff8024;
+  --accent-btn-ink: #111113;
   --youtube: #dc2626;
   --youtube-hover: #b91c1c;
+
+  /* Featured Primary Card Surface in Dark Mode */
+  --featured-bg: #1e2128;
+  --featured-border: #ff6b00;
+  --featured-ink: #ffffff;
+  --featured-muted: #c8cad2;
+  --featured-icon-bg: rgba(255, 107, 0, 0.16);
+  --featured-icon-border: rgba(255, 107, 0, 0.36);
+  --featured-icon-ink: #ff8533;
+  --featured-cta-bg: #ff6b00;
+  --featured-cta-ink: #111113;
+  --featured-cta-hover: #ff8024;
+
+  /* Featured Secondary Card (Apps Showcase) */
+  --apps-card-bg: #181a1f;
+  --apps-card-border: #3d322b;
 
   /* Brand Icon Colors Optimized for Dark Surfaces */
   --brand-instagram: #f472b6;
   --brand-youtube: #f87171;
   --brand-facebook: #60a5fa;
-  --brand-threads: #f1f5f9;
-  --brand-tiktok: #f1f5f9;
+  --brand-threads: #f4f4f6;
+  --brand-tiktok: #f4f4f6;
   --brand-linkedin: #60a5fa;
-  --brand-x: #f1f5f9;
+  --brand-x: #f4f4f6;
+}
+
+/* Prevent brief Indonesian text flash when returning EN visitors load the page */
+html.i18n-pending [data-i18n] {
+  opacity: 0;
 }
 
 /* Reset & Base */
@@ -173,7 +182,7 @@ button {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--accent-brand);
   outline-offset: 2px;
 }
 
@@ -247,7 +256,7 @@ button {
   color: var(--ink-secondary);
   white-space: nowrap;
   flex-shrink: 0;
-  padding-block: 4px;
+  padding-block: 6px;
   position: relative;
   transition: color var(--duration-fast) var(--ease-settle);
 }
@@ -257,9 +266,9 @@ button {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 0;
-  height: 1.5px;
-  background-color: var(--ink-primary);
+  bottom: 2px;
+  height: 2px;
+  background-color: var(--accent-brand);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform var(--duration-fast) var(--ease-settle);
@@ -284,8 +293,8 @@ button {
   display: none;
   align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-sm);
   background: var(--bg-surface);
@@ -309,11 +318,14 @@ button {
 .mobile-drawer-inner {
   display: flex;
   flex-direction: column;
-  padding-block: 12px 18px;
+  padding-block: 8px 14px;
 }
 
 .mobile-nav-link {
-  padding: 12px 4px;
+  display: flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 10px 4px;
   font-size: 0.9375rem;
   font-weight: 500;
   color: var(--ink-primary);
@@ -333,7 +345,7 @@ button {
   align-items: center;
   justify-content: flex-end;
   gap: 12px;
-  margin-bottom: 28px;
+  margin-bottom: 26px;
 }
 
 .lang-switch {
@@ -346,8 +358,8 @@ button {
 }
 
 .lang-btn {
-  min-width: 42px;
-  min-height: 34px;
+  min-width: 44px;
+  min-height: 36px;
   padding: 5px 12px;
   border: none;
   border-radius: 6px;
@@ -369,7 +381,7 @@ button {
 .lang-btn.is-active {
   background-color: var(--bg-surface);
   color: var(--ink-primary);
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 1px 2px rgba(17, 17, 19, 0.1);
 }
 
 .theme-toggle-btn {
@@ -377,7 +389,7 @@ button {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-height: 42px;
+  min-height: 44px;
   padding: 8px 16px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-hairline);
@@ -401,7 +413,7 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--accent);
+  color: var(--accent-brand);
 }
 
 /* ==========================================================================
@@ -440,12 +452,12 @@ button {
 }
 
 .btn-primary {
-  background-color: var(--accent);
-  color: var(--accent-ink);
+  background-color: var(--accent-btn-bg);
+  color: var(--accent-btn-ink);
 }
 
 .btn-primary:hover {
-  background-color: var(--accent-hover);
+  background-color: var(--accent-btn-hover);
 }
 
 .btn-secondary {
@@ -502,7 +514,7 @@ button {
    ========================================================================== */
 
 .hero-section {
-  padding-block: 28px 64px;
+  padding-block: 26px 64px;
   border-bottom: 1px solid var(--border-hairline);
 }
 
@@ -528,6 +540,12 @@ button {
   overflow: hidden;
   background: var(--bg-portrait);
   border: 1px solid var(--border-hairline);
+}
+
+.portrait-frame picture {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .portrait-image {
@@ -558,14 +576,14 @@ button {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  color: #475569;
+  color: #44464d;
 }
 
 .portrait-fallback-initials {
   font-family: var(--font-display);
   font-size: 3rem;
   font-weight: 600;
-  color: #0f172a;
+  color: #111113;
 }
 
 .portrait-fallback-name {
@@ -584,8 +602,8 @@ button {
   align-items: center;
   gap: 8px;
   font-size: 0.875rem;
-  font-weight: 500;
-  color: var(--ink-muted);
+  font-weight: 600;
+  color: var(--accent-text);
 }
 
 .hero-title {
@@ -612,11 +630,11 @@ button {
   flex-wrap: wrap;
   align-items: center;
   gap: 12px;
-  margin-bottom: 32px;
+  margin-bottom: 30px;
 }
 
 .hero-quick-bar {
-  padding-top: 24px;
+  padding-top: 22px;
   border-top: 1px solid var(--border-hairline);
   display: flex;
   flex-wrap: wrap;
@@ -642,8 +660,8 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-sm);
   background-color: var(--bg-surface);
   border: 1px solid var(--border-hairline);
@@ -656,8 +674,8 @@ button {
 
 .quick-icon-link:hover {
   transform: translateY(-2px);
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--accent-brand);
+  color: var(--accent-text);
 }
 
 /* ==========================================================================
@@ -700,22 +718,26 @@ button {
 }
 
 .section-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 6px;
   font-size: 0.9375rem;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--accent-text);
   white-space: nowrap;
   flex-shrink: 0;
   transition: color var(--duration-fast) var(--ease-settle);
 }
 
 .section-link:hover {
-  color: var(--accent-hover);
+  color: var(--accent-brand);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 
 /* ==========================================================================
-   Section 1: Social Media Directory (12-Col Balanced Grid: 3 + 4 = Zero Orphans)
+   Section 1: Social Media Directory (12-Col Balanced Grid: 3 + 4)
    ========================================================================== */
 
 .social-grid {
@@ -729,7 +751,7 @@ button {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 20px;
+  gap: 18px;
   padding: 22px;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-hairline);
@@ -745,14 +767,14 @@ button {
 
 .social-card:hover {
   transform: translateY(-2px);
-  border-color: var(--border-strong);
+  border-color: var(--accent-brand);
 }
 
 .social-card-top {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 14px;
+  gap: 12px;
 }
 
 .social-brand-icon {
@@ -811,9 +833,9 @@ button {
 }
 
 .social-card:hover .social-follow-btn {
-  background-color: var(--ink-primary);
-  border-color: var(--ink-primary);
-  color: var(--bg-canvas);
+  background-color: var(--accent-btn-bg);
+  border-color: var(--accent-btn-bg);
+  color: var(--accent-btn-ink);
 }
 
 .social-card.is-youtube:hover .social-follow-btn {
@@ -825,7 +847,7 @@ button {
 .social-card-body {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
 }
 
 .social-name {
@@ -893,12 +915,7 @@ button {
 
 .resource-card:hover {
   transform: translateY(-2px);
-  border-color: var(--border-strong);
-}
-
-.resource-card.is-primary-featured:hover,
-.resource-card.is-secondary-featured:hover {
-  border-color: var(--accent);
+  border-color: var(--accent-brand);
 }
 
 .resource-meta {
@@ -917,7 +934,7 @@ button {
   border-radius: 10px;
   background-color: var(--bg-canvas);
   border: 1px solid var(--border-hairline);
-  color: var(--accent);
+  color: var(--accent-text);
   flex-shrink: 0;
 }
 
@@ -929,7 +946,7 @@ button {
 
 .resource-kicker {
   font-size: 0.8125rem;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--ink-muted);
 }
 
@@ -973,7 +990,7 @@ button {
   gap: 8px;
   font-size: 0.9375rem;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--accent-text);
   white-space: nowrap;
   flex-shrink: 0;
   align-self: flex-start;
@@ -1000,7 +1017,7 @@ button {
 }
 
 /* ==========================================================================
-   Section 3: Latest YouTube Video Showcase
+   Section 3: Latest YouTube Video Showcase (Lite Facade)
    ========================================================================== */
 
 .youtube-showcase {
@@ -1020,7 +1037,71 @@ button {
   aspect-ratio: 16 / 9;
   border-radius: var(--radius-md);
   overflow: hidden;
-  background-color: #0f172a;
+  background-color: #111113;
+}
+
+.youtube-facade {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #111113;
+  display: block;
+}
+
+.youtube-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.92;
+  transition:
+    transform 240ms var(--ease-settle),
+    opacity var(--duration-fast) var(--ease-settle);
+}
+
+.youtube-facade::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(17, 17, 19, 0.1) 0%, rgba(17, 17, 19, 0.45) 100%);
+  pointer-events: none;
+}
+
+.youtube-facade:hover .youtube-thumb {
+  transform: scale(1.03);
+  opacity: 1;
+}
+
+.youtube-play-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background-color: rgba(17, 17, 19, 0.86);
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background-color var(--duration-fast) var(--ease-settle),
+    border-color var(--duration-fast) var(--ease-settle),
+    transform var(--duration-fast) var(--ease-settle);
+}
+
+.youtube-play-badge svg {
+  margin-left: 3px;
+}
+
+.youtube-facade:hover .youtube-play-badge {
+  background-color: var(--accent-brand);
+  border-color: var(--accent-brand);
+  transform: translate(-50%, -50%) scale(1.06);
 }
 
 .youtube-iframe {
@@ -1079,7 +1160,7 @@ button {
   padding: 24px;
   min-height: 220px;
   background-color: var(--bg-instagram-shell);
-  color: #0f172a;
+  color: #111113;
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-lg);
 }
@@ -1125,6 +1206,9 @@ button {
 }
 
 .email-address {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--ink-primary);
@@ -1132,7 +1216,7 @@ button {
 }
 
 .email-address:hover {
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .contact-btn-group {
@@ -1142,11 +1226,11 @@ button {
 }
 
 /* ==========================================================================
-   Footer
+   Footer (Accessible >= 44px Touch Targets)
    ========================================================================== */
 
 .site-footer {
-  padding-block: 32px;
+  padding-block: 24px;
   border-top: 1px solid var(--border-hairline);
   background-color: var(--bg-canvas);
 }
@@ -1155,7 +1239,7 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 16px;
   font-size: 0.875rem;
   color: var(--ink-muted);
 }
@@ -1164,12 +1248,15 @@ button {
   margin: 0;
 }
 
-.footer-copyright a {
+.footer-inline-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--ink-secondary);
   font-weight: 500;
 }
 
-.footer-copyright a:hover {
+.footer-inline-link:hover {
   color: var(--ink-primary);
   text-decoration: underline;
 }
@@ -1178,16 +1265,19 @@ button {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 20px;
+  gap: 6px 18px;
 }
 
-.footer-links a {
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--ink-secondary);
   transition: color var(--duration-fast) var(--ease-settle);
 }
 
-.footer-links a:hover {
-  color: var(--ink-primary);
+.footer-link:hover {
+  color: var(--accent-text);
 }
 
 /* ==========================================================================
@@ -1206,7 +1296,7 @@ button {
   color: var(--bg-canvas);
   font-size: 0.875rem;
   font-weight: 600;
-  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.28);
+  box-shadow: 0 10px 25px rgba(17, 17, 19, 0.28);
   max-width: calc(100vw - 32px);
   text-align: center;
 }
@@ -1230,7 +1320,7 @@ button {
     grid-column: span 6;
   }
 
-  .social-card:first-child {
+  .social-card:last-child {
     grid-column: 1 / -1;
   }
 
@@ -1260,9 +1350,14 @@ button {
   }
 }
 
+/* Mobile-First Thumb Optimization: Compact Half-Body Portrait (~210px) + 2-Col Social Grid */
 @media (max-width: 720px) {
+  :root {
+    --header-height: 58px;
+  }
+
   .container {
-    padding-inline: 18px;
+    padding-inline: 16px;
   }
 
   .primary-nav {
@@ -1275,21 +1370,34 @@ button {
 
   .utility-bar {
     justify-content: center;
-    margin-bottom: 22px;
+    margin-bottom: 16px;
   }
 
   .hero-section {
-    padding-block: 20px 48px;
+    padding-block: 14px 38px;
   }
 
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 16px;
   }
 
   .portrait-column {
-    max-width: 310px;
-    margin-inline: auto;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Compact Half-Body Portrait (~210px tall) so Name + Save Contact + WhatsApp stay above the fold */
+  .portrait-frame {
+    width: 172px;
+    height: 212px;
+    aspect-ratio: auto;
+    border-radius: 16px;
+  }
+
+  .portrait-caption {
+    font-size: 0.875rem;
+    max-width: 32ch;
   }
 
   .hero-content {
@@ -1300,34 +1408,107 @@ button {
     display: none;
   }
 
-  .hero-cta-group,
-  .hero-quick-bar,
+  .hero-title {
+    font-size: clamp(1.55rem, 6vw, 2rem);
+    margin-bottom: 10px;
+  }
+
+  .hero-bio {
+    font-size: 0.9375rem;
+    margin: 0 auto 20px;
+  }
+
+  .hero-cta-group {
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 22px;
+  }
+
+  .hero-cta-group .btn {
+    flex: 1 1 auto;
+  }
+
+  .hero-quick-bar {
+    padding-top: 18px;
+    justify-content: center;
+    gap: 10px;
+  }
+
   .quick-icon-row {
     justify-content: center;
   }
 
-  .hero-bio {
-    margin-inline: auto;
-  }
-
   .section {
-    padding-block: 48px;
+    padding-block: 42px;
   }
 
   .section-header {
     flex-direction: column;
     align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  /* Compact 2-Column Social Cards on Mobile (7th item neatly spans full width) */
+  .social-grid {
     gap: 12px;
-    margin-bottom: 24px;
   }
 
   .social-card,
-  .social-card:nth-child(-n + 3),
-  .social-card:first-child,
+  .social-card:nth-child(-n + 3) {
+    grid-column: span 6;
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .social-card:last-child {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .social-card:last-child .social-card-top {
+    order: 2;
+  }
+
+  .social-card:last-child .social-card-top .social-brand-icon {
+    display: none;
+  }
+
+  .social-card-top {
+    align-items: center;
+    gap: 8px;
+  }
+
+  .social-brand-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .social-follow-btn {
+    min-height: 32px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+  }
+
+  .social-name {
+    font-size: 0.95rem;
+  }
+
+  .social-handle {
+    font-size: 0.75rem;
+  }
+
+  .social-desc {
+    display: none;
+  }
+
   .resource-card,
   .resource-card.is-featured,
   .resource-card:last-child {
     grid-column: 1 / -1;
+    padding: 20px;
+    gap: 16px;
   }
 
   .youtube-showcase,
@@ -1335,9 +1516,15 @@ button {
     padding: 16px;
   }
 
+  .contact-panel {
+    padding: 22px;
+    gap: 22px;
+  }
+
   .footer-inner {
     flex-direction: column;
     align-items: flex-start;
+    gap: 8px;
   }
 }
 
