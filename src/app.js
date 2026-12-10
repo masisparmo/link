@@ -143,6 +143,13 @@ function applyLanguage(lang, persist = false) {
     }
   });
 
+  const waHref = t('whatsappUrl');
+  if (waHref) {
+    document.querySelectorAll('[data-whatsapp-link]').forEach((el) => {
+      el.setAttribute('href', waHref);
+    });
+  }
+
   document.querySelectorAll('.lang-btn').forEach((btn) => {
     const isActive = btn.getAttribute('data-lang') === currentLang;
     btn.classList.toggle('is-active', isActive);

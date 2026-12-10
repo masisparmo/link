@@ -30,6 +30,9 @@
   --accent-btn-bg: #d45000;
   --accent-btn-hover: #b84400;
   --accent-btn-ink: #ffffff;
+  --whatsapp-bg: #15803d;
+  --whatsapp-hover: #166534;
+  --whatsapp-ink: #ffffff;
   --youtube: #c81e1e;
   --youtube-hover: #a51818;
 
@@ -100,6 +103,9 @@
   --accent-btn-bg: #ff6b00;
   --accent-btn-hover: #ff8024;
   --accent-btn-ink: #111113;
+  --whatsapp-bg: #22c55e;
+  --whatsapp-hover: #34d372;
+  --whatsapp-ink: #071a0d;
   --youtube: #dc2626;
   --youtube-hover: #b91c1c;
 
@@ -504,21 +510,21 @@ button {
   background-color: var(--youtube-hover);
 }
 
-.wa-icon {
-  color: #16a34a;
-  flex-shrink: 0;
-}
-
-[data-theme='dark'] .wa-icon {
-  color: #4ade80;
+.btn-whatsapp {
+  background-color: var(--whatsapp-bg);
+  color: var(--whatsapp-ink);
+  border-color: transparent;
 }
 
 .btn-whatsapp:hover {
-  border-color: #16a34a;
+  background-color: var(--whatsapp-hover);
+  color: var(--whatsapp-ink);
+  border-color: transparent;
 }
 
-[data-theme='dark'] .btn-whatsapp:hover {
-  border-color: #4ade80;
+.wa-icon {
+  color: currentColor;
+  flex-shrink: 0;
 }
 
 /* ==========================================================================
@@ -642,12 +648,19 @@ button {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   max-width: 500px;
-  margin-bottom: 30px;
+  margin-bottom: 12px;
 }
 
 .hero-cta-group .btn {
   width: 100%;
   min-width: 0;
+}
+
+.hero-cta-microcopy {
+  margin: 0 0 24px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--ink-muted);
 }
 
 .hero-quick-bar {
@@ -1910,7 +1923,12 @@ button {
     gap: 10px;
     max-width: none;
     width: 100%;
-    margin-bottom: 22px;
+    margin-bottom: 10px;
+  }
+
+  .hero-cta-microcopy {
+    margin-bottom: 18px;
+    font-size: 0.78125rem;
   }
 
   .hero-cta-group .btn {
